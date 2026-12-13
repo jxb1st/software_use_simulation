@@ -87,3 +87,16 @@ ul.dialogue li.event { color: var(--ink-2, #5f5b55); font-style: italic; }
 ul.dialogue li.event .who { font-style: normal; font-weight: 500; }
 ul.dialogue .tag { display: inline-block; margin-left: 0.35rem; font-size: 0.76rem; color: var(--ink-2, #5f5b55); border: 1px solid var(--rule, #dad7d0); border-radius: 3px; padding: 0 0.3rem; white-space: nowrap; }
 ul.dialogue .tag.flag { border-color: var(--accent, #4b2e83); color: var(--accent, #4b2e83); }
+/* Interface actions (2026-12-12): several clips for one verb, the glossary of bracket words, the four task videos two abreast,
+   and the list of sentences with the window after each. */
+.actions .clips figure.fig + figure.fig { margin-top: 0.9rem; }
+dl.facts.slots { font-size: 0.9rem; margin: 0.4rem 0 0.6rem; }
+.media-grid.tasks-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.media-grid.tasks-grid video { width: 100%; aspect-ratio: 16 / 9; background: #000; display: block; }
+.steps-grid { list-style: none; margin: 0.8rem 0 1.2rem; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.3rem 1.2rem; }
+.steps-grid img { width: 100%; height: auto; aspect-ratio: 16 / 9; display: block; background: var(--field, #f3f2ee); }
+.steps-grid .said { margin: 0.4rem 0 0.15rem; font-size: 0.92rem; font-weight: 600; line-height: 1.35; }
+.steps-grid ol.did { margin: 0 0 0 1.2rem; padding: 0; font-size: 0.85rem; line-height: 1.4; color: var(--ink-2, #5f5b55); }
+.steps-grid .when { margin: 0.15rem 0 0; font-size: 0.8rem; color: var(--ink-3, #8b867e); }
+@media (max-width: 52rem) { .steps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 34rem) { .steps-grid, .media-grid.tasks-grid { grid-template-columns: 1fr; } }
